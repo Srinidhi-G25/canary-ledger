@@ -1,5 +1,8 @@
-# Corporate Financial Distress Prediction
+# Corporate Financial Distress Prediction 🐤
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://srinidhi-g25-canary-ledger-app-jfxknl.streamlit.app)
+
+**🔗 Live demo:** https://srinidhi-g25-canary-ledger-app-jfxknl.streamlit.app
 Predicting whether a company will go bankrupt 1–5 years out, using the
 [Polish Companies Bankruptcy Data Set](https://archive.ics.uci.edu) (UCI,
 Zięba, Tomczak & Tomczak, 2016) — ~64 financial ratios per company, per year,
