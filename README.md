@@ -1,3 +1,10 @@
+> **📦 Archived: this is my first version of this project.**
+>
+> I realized I couldn't explain every part of it, so I rebuilt it from scratch to understand each step: the data, honest testing, model choices, calibration and explanations.
+>
+> 👉 **See the rebuilt version: [canary-rebuild](https://github.com/Srinidhi-G25/canary-rebuild)** · **Live app: [canary-rebuild-sri.streamlit.app](https://canary-rebuild-sri.streamlit.app/)**
+
+---
 # Corporate Financial Distress Prediction 🐤
 
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://srinidhi-g25-canary-ledger-app-jfxknl.streamlit.app)
